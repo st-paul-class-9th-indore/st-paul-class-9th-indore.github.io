@@ -7,8 +7,8 @@
 
 <!-- Primary SEO -->
 <title>Class IX-E Digital Handbook 2026–27 | St. Paul Higher Secondary School, Indore</title>
-<meta name="description" content="Class IX-E digital handbook for St. Paul Higher Secondary School, Indore: timetable, calendar, NCERT formulas, notifications, uniform, fees, prayers, sports and more for 2026–27.">
-<meta name="keywords" content="Class IX-E, St. Paul Indore, St. Paul Higher Secondary School, class 9 timetable, NCERT formulas, school calendar, Indore school portal">
+<meta name="description" content="Class IX-E digital handbook for St. Paul Higher Secondary School, Indore: timetable, calendar, NCERT formulas, notifications, uniform, fees, prayers, sports, practice MCQs and more for 2026–27.">
+<meta name="keywords" content="Class IX-E, St. Paul Indore, St. Paul Higher Secondary School, class 9 timetable, NCERT formulas, class 9 MCQ, school calendar, Indore school portal">
 <meta name="author" content="Mohak Choubey">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://st-paul-class-9th-indore.github.io/">
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Class IX-E Portal · St. Paul Indore">
 <meta property="og:title" content="Class IX-E Digital Handbook 2026–27 | St. Paul Indore">
-<meta property="og:description" content="Timetable, calendar, NCERT formulas, notifications and school info for Class IX-E, all in one place.">
+<meta property="og:description" content="Timetable, calendar, NCERT formulas, notifications, practice MCQs and school info for Class IX-E, all in one place.">
 <meta property="og:url" content="https://st-paul-class-9th-indore.github.io/">
 <meta property="og:image" content="https://st-paul-class-9th-indore.github.io/IX.png">
 <meta property="og:image:alt" content="Class IX-E Portal, St. Paul Indore">
@@ -73,7 +73,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap" rel="stylesheet">
-
 
 <style>
 /* ══════════════════════════════════════════
@@ -276,6 +275,13 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.announcement-bar a {
+  color: var(--amber);
+  text-decoration: underline;
+  font-weight: 700;
 }
 
 /* ══════════════════════════════════════════
@@ -414,7 +420,33 @@ body {
 }
 
 /* ══════════════════════════════════════════
-   NAV TILES — the main event
+   SEARCH
+══════════════════════════════════════════ */
+.search-wrap { margin: 4px 0 14px; }
+#tileSearch {
+  width: 100%; height: var(--touch);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 0 18px;
+  font-family: var(--f); font-size: 1rem;
+  background: var(--surface); color: var(--text);
+  outline: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+#tileSearch:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--blue-light);
+}
+.no-results {
+  display: none;
+  text-align: center;
+  color: var(--text-3);
+  font-size: .9rem;
+  padding: 20px 0;
+}
+
+/* ══════════════════════════════════════════
+   NAV TILES
 ══════════════════════════════════════════ */
 .tiles {
   display: grid;
@@ -442,6 +474,13 @@ body {
 }
 .tile:hover .tile-ico { transform: scale(1.08); }
 .tile:active { transform: translateY(0); box-shadow: var(--shadow); }
+.tile.hidden { display: none; }
+
+/* Featured tile (quiz) */
+.tile.featured {
+  border: 2px solid var(--blue);
+  background: linear-gradient(180deg, #ffffff 0%, var(--blue-light) 100%);
+}
 
 .tile-ico {
   font-size: 1.6rem;
@@ -450,6 +489,10 @@ body {
   display: flex; align-items: center; justify-content: center;
   width: 44px; height: 44px;
   border-radius: var(--r-sm);
+}
+.tile-ico.txt {
+  font-size: .8rem; font-weight: 800;
+  color: var(--blue-dark);
 }
 
 /* Colour variants per tile */
@@ -645,11 +688,20 @@ body {
   font-weight: 600;
 }
 .drawer-link-ico { font-size: 1rem; width: 20px; text-align: center; flex-shrink: 0; }
-.drawer-divider { height: 1px; background: var(--border); margin: 8px 4px; }
+.drawer-divider { height: 1px; background: var(--border); margin: 8px 4px; list-style: none; }
 .drawer-section {
+  list-style: none;
   padding: 10px 14px 4px;
   font-size: .65rem; font-weight: 700; letter-spacing: .8px;
   text-transform: uppercase; color: var(--text-3);
+}
+
+/* Image support inside tiles */
+.tile-ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 /* ══════════════════════════════════════════
@@ -678,6 +730,7 @@ body {
   .bottom-row { grid-template-columns: 1fr; }
   .footer { grid-template-columns: 1fr 1fr; gap: 28px; }
   .foot-col:last-child { grid-column: span 2; }
+  .announcement-bar { top: 60px; padding: 10px 18px; }
 }
 
 /* ══════════════════════════════════════════
@@ -701,15 +754,7 @@ body {
   .footer { grid-template-columns: 1fr; gap: 24px; }
   .foot-col:last-child { grid-column: span 1; }
   .foot-bottom { flex-direction: column; align-items: flex-start; }
-}
-
-   /* webp images adding css */
-   
-   .tile-ico img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+  .announcement-bar { font-size: .78rem; }
 }
 
 /* ══════════════════════════════════════════
@@ -723,7 +768,7 @@ body {
   .stat { padding: 14px 16px; }
   .tiles { gap: 10px; }
   .tile { padding: 18px 10px 14px; }
-  .sec-title { margin: 16px 0 8px; }                                           
+  .sec-title { margin: 16px 0 8px; }
 }
 
 /* Page entry animation */
@@ -756,24 +801,25 @@ body {
     <button class="drawer-close" onclick="closeDrawer()" aria-label="Close">✕</button>
   </div>
   <ul class="drawer-links">
-    <li><a href="#"              class="drawer-link active"><span class="drawer-link-ico">🏠</span>Dashboard</a></li>
-    <li><a href="timetable"     class="drawer-link"><span class="drawer-link-ico">🕒</span>Time Table</a></li>
-    <li><a href="calendar"      class="drawer-link"><span class="drawer-link-ico">📅</span>Calendar</a></li>
-    <li><a href="https://https://st-paul-class-9th-indore.github.io/formulas/" class="drawer-link"><span class="drawer-link-ico">📐</span>Formulas</a></li>
-    <li><a href="https://https://st-paul-class-9th-indore.github.io/notify_me/" class="drawer-link"><span class="drawer-link-ico">🔔</span>Notifications</a></li>
-    <li><a href="Smartboard-questions-answer-saver-on-browser-(made_by_mohak)" class="drawer-link"><span class="drawer-link-ico">📝</span>Text Tool</a></li>
-    <div class="drawer-divider"></div>
-    <div class="drawer-section">School Life</div>
-    <li><a href="uniform"       class="drawer-link"><span class="drawer-link-ico">👔</span>Uniform</a></li>
-    <li><a href="fees"          class="drawer-link"><span class="drawer-link-ico">💳</span>Fees</a></li>
-    <li><a href="prayer"        class="drawer-link"><span class="drawer-link-ico">🙏</span>Prayers</a></li>
-    <li><a href="timing"        class="drawer-link"><span class="drawer-link-ico">⏰</span>Timings</a></li>
-    <li><a href="tagboard"      class="drawer-link"><span class="drawer-link-ico">📌</span>Tag Board</a></li>
-    <li><a href="students"      class="drawer-link"><span class="drawer-link-ico">👥</span>Students</a></li>
-    <li><a href="sports"        class="drawer-link"><span class="drawer-link-ico">🏅</span>Sports</a></li>
-    <li><a href="cultural"      class="drawer-link"><span class="drawer-link-ico">🎭</span>Cultural</a></li>
-    <li><a href="coscholasticassesment" class="drawer-link"><span class="drawer-link-ico">🎨</span>Activities</a></li>
-    <li><a href="pta"           class="drawer-link"><span class="drawer-link-ico">🤝</span>PTA Prizes</a></li>
+    <li><a href="#"                       class="drawer-link active"><span class="drawer-link-ico">🏠</span>Dashboard</a></li>
+    <li><a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/" class="drawer-link"><span class="drawer-link-ico">📝</span>Test Your Knowledge</a></li>
+    <li><a href="timetable"               class="drawer-link"><span class="drawer-link-ico">🕒</span>Time Table</a></li>
+    <li><a href="calendar"                class="drawer-link"><span class="drawer-link-ico">📅</span>Calendar</a></li>
+    <li><a href="https://st-paul-class-9th-indore.github.io/formulas/"   class="drawer-link"><span class="drawer-link-ico">📐</span>Formulas</a></li>
+    <li><a href="https://st-paul-class-9th-indore.github.io/notify_me/" class="drawer-link"><span class="drawer-link-ico">🔔</span>Notifications</a></li>
+    <li><a href="Smartboard-questions-answer-saver-on-browser-(made_by_mohak)" class="drawer-link"><span class="drawer-link-ico">✏️</span>Text Tool</a></li>
+    <li class="drawer-divider" aria-hidden="true"></li>
+    <li class="drawer-section">School Life</li>
+    <li><a href="uniform"                 class="drawer-link"><span class="drawer-link-ico">👔</span>Uniform</a></li>
+    <li><a href="fees"                    class="drawer-link"><span class="drawer-link-ico">💳</span>Fees</a></li>
+    <li><a href="prayer"                  class="drawer-link"><span class="drawer-link-ico">🙏</span>Prayers</a></li>
+    <li><a href="timing"                  class="drawer-link"><span class="drawer-link-ico">⏰</span>Timings</a></li>
+    <li><a href="tagboard"                class="drawer-link"><span class="drawer-link-ico">📌</span>Tag Board</a></li>
+    <li><a href="students"                class="drawer-link"><span class="drawer-link-ico">👥</span>Students</a></li>
+    <li><a href="sports"                  class="drawer-link"><span class="drawer-link-ico">🏅</span>Sports</a></li>
+    <li><a href="cultural"                class="drawer-link"><span class="drawer-link-ico">🎭</span>Cultural</a></li>
+    <li><a href="coscholasticassesment"   class="drawer-link"><span class="drawer-link-ico">🎨</span>Activities</a></li>
+    <li><a href="pta"                     class="drawer-link"><span class="drawer-link-ico">🤝</span>PTA Prizes</a></li>
   </ul>
 </nav>
 
@@ -795,8 +841,9 @@ body {
     <div class="tb-clock" id="tbClock">00:00:00</div>
 
     <div class="topbar-actions">
-      <a href="https://https://st-paul-class-9th-indore.github.io/notify_me/" class="tb-btn tb-btn-ghost">🔔 Notify</a>
-      <a href="https://https://st-paul-class-9th-indore.github.io/formulas/" class="tb-btn tb-btn-ghost">📐 Formulas</a>
+      <a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/" class="tb-btn tb-btn-ghost">📝 Practice MCQs</a>
+      <a href="https://st-paul-class-9th-indore.github.io/notify_me/" class="tb-btn tb-btn-ghost">🔔 Notify</a>
+      <a href="https://st-paul-class-9th-indore.github.io/formulas/" class="tb-btn tb-btn-ghost">📐 Formulas</a>
       <a href="timetable" class="tb-btn tb-btn-primary">🕒 Timetable</a>
     </div>
   </div>
@@ -804,7 +851,14 @@ body {
 
 <!-- ── ANNOUNCEMENT BAR ────────────────────────── -->
 <div class="announcement-bar">
-  <span>📢 <strong>Announcement:</strong>  School launched "Paulite Pulse" on 17/10/2026" </span>
+  <span>
+    📢 <strong>Announcement:</strong>
+    Paulite Pulse was launched on 17/10/2026.
+    <a href="https://stpaulindore.github.io/paulite-pulse">Read it here</a>
+    &nbsp;|&nbsp;
+    <strong>New:</strong> Practice Class 9 Science MCQs on
+    <a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/">Test Your Knowledge</a>
+  </span>
 </div>
 
 <!-- ── MAIN ────────────────────────────────────── -->
@@ -819,10 +873,11 @@ body {
       <p class="hero-sub">Academic Year 2026 – 27 &nbsp;·&nbsp; Everything your class needs, in one place.</p>
       <div class="hero-tags">
         <span class="hero-tag solid">📚 2026–27</span>
+        <a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/" class="hero-tag">📝 Test Your Knowledge</a>
         <a href="timetable"  class="hero-tag">🕒 Timetable</a>
         <a href="calendar"   class="hero-tag">📅 Calendar</a>
-           <a href="https://stpaulindore.github.io/paulite-pulse"   class="hero-tag"> 📰 Paulite Pulse </a>
-        <a href="Digital-voting-site-class-9th-e-st-paul-indore-unofficialsite" class="hero-tag"> Elections </a>
+        <a href="https://stpaulindore.github.io/paulite-pulse" class="hero-tag">📰 Paulite Pulse</a>
+        <a href="Digital-voting-site-class-9th-e-st-paul-indore-unofficialsite" class="hero-tag">🗳️ Elections</a>
         <a href="prayer" class="hero-tag">🙏 Prayers</a>
       </div>
     </div>
@@ -852,60 +907,64 @@ body {
     </a>
   </div>
 
-  <!-- TILES SECTION -->
+  <!-- QUICK ACCESS -->
   <div class="sec-title">Quick Access</div>
+
+  <div class="search-wrap">
+    <input id="tileSearch" type="search" placeholder="Search tools, e.g. timetable, fees, sports" aria-label="Search quick access" autocomplete="off">
+  </div>
+
   <div class="tiles" role="list" aria-label="Quick access tiles">
 
+    <a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/" class="tile featured" role="listitem">
+      <div class="tile-ico txt t-blue">MCQ</div>
+      <span class="tile-label">Test Your Knowledge</span>
+      <span class="tile-badge">New</span>
+    </a>
+
     <a href="https://escapetheschool.github.io" class="tile" role="listitem" target="_blank" rel="noopener">
-  <div class="tile-ico t-red">🏃‍♂️</div>
-  <span class="tile-label">Game - Escape The School</span>
-  <span class="tile-badge">New</span>
-</a>
+      <div class="tile-ico t-red">🏃‍♂️</div>
+      <span class="tile-label">Game - Escape The School</span>
+      <span class="tile-badge">New</span>
+    </a>
 
     <a href="chat" class="tile" role="listitem">
-      <div class="tile-ico t-purple"> 💬 </div>
-      <span class="tile-label"> Chat </span>
-       <span class="tile-badge">New </span>
-    
-    </a>
-    
-    <a href="https://stpaulindore.github.io/paulite-pulse" class="tile" role="listitem">
-      <div class="tile-ico t-purple"> LIVE🔴 </div>
-      <span class="tile-label"> Paulite Pulse </span>
-    
+      <div class="tile-ico t-purple">💬</div>
+      <span class="tile-label">Chat</span>
+      <span class="tile-badge">New</span>
     </a>
 
-   <a href="Digital-voting-site-class-9th-e-st-paul-indore-unofficialsite" class="tile" role="listitem">
-    <div class="tile-ico t-green">
+    <a href="https://stpaulindore.github.io/paulite-pulse" class="tile" role="listitem">
+      <div class="tile-ico t-purple">LIVE🔴</div>
+      <span class="tile-label">Paulite Pulse</span>
+    </a>
+
+    <a href="Digital-voting-site-class-9th-e-st-paul-indore-unofficialsite" class="tile" role="listitem">
+      <div class="tile-ico t-green">
         <img src="Vote.webp" alt="Voting System">
-    </div>
-    <span class="tile-label">Voting System (DVS)</span>
-       
-</a>
+      </div>
+      <span class="tile-label">Voting System (DVS)</span>
+    </a>
+
     <a href="https://st-paul-class-9th-indore.github.io/News-Feed" class="tile" role="listitem">
       <div class="tile-ico t-purple">📰</div>
-      <span class="tile-label"> NewsFeed </span>
-      
+      <span class="tile-label">NewsFeed</span>
     </a>
 
-     <a href="https://st-paul-class-9th-indore.github.io/3d-seats-1791300145443" class="tile" role="listitem">
-      <div class="tile-ico t-green"> 3D </div>
-      <span class="tile-label"> 3D View </span>
-                    
-                                                                   
+    <a href="https://st-paul-class-9th-indore.github.io/3d-seats-1791300145443" class="tile" role="listitem">
+      <div class="tile-ico t-green">3D</div>
+      <span class="tile-label">3D View</span>
     </a>
 
-     <a href="https://st-paul-class-9th-indore.github.io/students-daily-rotation-1712" class="tile" role="listitem">
-      <div class="tile-ico t-teal"> 🪑 </div>
-      <span class="tile-label"> Seating Arrangement </span>
-  
-    </a> 
-    
-     <a href="timetable" class="tile" role="listitem">
+    <a href="https://st-paul-class-9th-indore.github.io/students-daily-rotation-1712" class="tile" role="listitem">
+      <div class="tile-ico t-teal">🪑</div>
+      <span class="tile-label">Seating Arrangement</span>
+    </a>
+
+    <a href="timetable" class="tile" role="listitem">
       <div class="tile-ico t-blue">🕒</div>
       <span class="tile-label">Time Table</span>
     </a>
-
 
     <a href="calendar" class="tile" role="listitem">
       <div class="tile-ico t-indigo">📅</div>
@@ -917,15 +976,12 @@ body {
       <span class="tile-label">Students</span>
     </a>
 
-    
-       <a href="https://https://st-paul-class-9th-indore.github.io/formulas/" class="tile" role="listitem">
+    <a href="https://st-paul-class-9th-indore.github.io/formulas/" class="tile" role="listitem">
       <div class="tile-ico t-purple">📐</div>
       <span class="tile-label">Formulas</span>
-  
     </a>
 
-
-    <a href="https://https://st-paul-class-9th-indore.github.io/notify_me/" class="tile" role="listitem">
+    <a href="https://st-paul-class-9th-indore.github.io/notify_me/" class="tile" role="listitem">
       <div class="tile-ico t-amber">🔔</div>
       <span class="tile-label">Notifications</span>
     </a>
@@ -987,6 +1043,8 @@ body {
 
   </div>
 
+  <p class="no-results" id="noResults">No tools match your search. Try a different word.</p>
+
   <!-- AUDIO + WEATHER -->
   <div class="sec-title">Live Info</div>
   <div class="bottom-row">
@@ -1029,10 +1087,11 @@ body {
     <div class="foot-col">
       <h4>Links</h4>
       <ul class="foot-links">
+        <li><a href="https://st-paul-class-9th-indore.github.io/Test-Your-Knowledge/" target="_blank" rel="noopener">Test Your Knowledge</a></li>
         <li><a href="feedback.html">Feedback</a></li>
         <li><a href="about.html">About this portal</a></li>
         <li><a href="https://mohakdev1220.github.io/websites_link/" target="_blank" rel="noopener">Our other sites</a></li>
-        <li><a href="https://https://st-paul-class-9th-indore.github.io/formulas/" target="_blank" rel="noopener">NCERT Formulas</a></li>
+        <li><a href="https://st-paul-class-9th-indore.github.io/formulas/" target="_blank" rel="noopener">NCERT Formulas</a></li>
         <li><a href="students">Class Roll</a></li>
       </ul>
     </div>
@@ -1111,6 +1170,27 @@ function tick() {
 }
 setInterval(tick, 1000);
 tick();
+
+/* ── SEARCH ──────────────────────────────────── */
+const searchInput = document.getElementById('tileSearch');
+const noResults   = document.getElementById('noResults');
+searchInput.addEventListener('input', function () {
+  const q = this.value.trim().toLowerCase();
+  let visible = 0;
+  document.querySelectorAll('.tiles .tile').forEach(function (t) {
+    const label = t.querySelector('.tile-label').textContent.toLowerCase();
+    const show = q === '' || label.includes(q);
+    t.classList.toggle('hidden', !show);
+    if (show) visible++;
+  });
+  noResults.style.display = (q !== '' && visible === 0) ? 'block' : 'none';
+});
+searchInput.addEventListener('keydown', function (e) {
+  if (e.key === 'Enter') {
+    const first = document.querySelector('.tiles .tile:not(.hidden)');
+    if (first) first.click();
+  }
+});
 
 /* ── AUDIO ───────────────────────────────────── */
 const audio = document.getElementById('introAudio');
