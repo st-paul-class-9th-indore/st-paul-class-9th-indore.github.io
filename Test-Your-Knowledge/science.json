@@ -1,0 +1,1074 @@
+{
+  "subject": "Science",
+  "class": 9,
+  "chapters": [
+    {
+      "chapterId": 1,
+      "chapterName": "Reproduction: How Life Continues",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which type of reproduction involves only one parent and produces genetically identical offspring?",
+          "options": ["Sexual reproduction", "Asexual reproduction", "Cross-pollination", "Meiosis"],
+          "answer": 1,
+          "explanation": "Asexual reproduction involves a single parent, and the offspring are almost exact copies of the parent (clones)."
+        },
+        {
+          "id": 2,
+          "question": "Which of these is an example of vegetative propagation?",
+          "options": ["Pollination by bees", "New plants sprouting from potato eyes", "Fertilisation inside an ovule", "Formation of gametes in anthers"],
+          "answer": 1,
+          "explanation": "Potato, ginger, money plant and sugarcane cuttings produce new plants from vegetative parts without seeds."
+        },
+        {
+          "id": 3,
+          "question": "Bryophyllum produces new plants from:",
+          "options": ["Its roots only", "Tiny plantlets sprouting on its leaves", "Its flowers", "Its seeds only"],
+          "answer": 1,
+          "explanation": "Tiny plantlets form on Bryophyllum leaves and eventually grow into new plants (Fig. 11.1)."
+        },
+        {
+          "id": 4,
+          "question": "Which method involves inserting a stem piece of one plant into a slit made in another plant?",
+          "options": ["Cutting", "Layering", "Grafting", "Tissue culture"],
+          "answer": 2,
+          "explanation": "In grafting, a cutting (Plant B) is fitted into a slit in a rooted plant (Plant A)."
+        },
+        {
+          "id": 5,
+          "question": "In layering, a flexible twig is:",
+          "options": ["Buried in soil while still attached to the parent plant", "Removed and placed in water immediately", "Cut into small pieces and planted", "Pollinated by insects"],
+          "answer": 0,
+          "explanation": "Roots develop from the buried part in about 10 to 15 days, and then the twig is cut from the parent."
+        },
+        {
+          "id": 6,
+          "question": "Plantlets for banana tissue culture are grown from which part of the plant?",
+          "options": ["Root tip", "Shoot tip (apical meristem)", "Flower petal", "Fruit pulp"],
+          "answer": 1,
+          "explanation": "Healthy plantlets are produced from the shoot tip (apical meristem) of selected plants."
+        },
+        {
+          "id": 7,
+          "question": "What is the main benefit of tissue culture in banana farming?",
+          "options": ["It produces seedless fruit only", "It eliminates virus-infected plants and ensures high yields", "It makes pollination unnecessary for all crops", "It increases the number of chromosomes"],
+          "answer": 1,
+          "explanation": "Mass-produced healthy plantlets help eliminate virus-infected plants and ensure high yields (Bridging Science and Society)."
+        },
+        {
+          "id": 8,
+          "question": "Yeast mainly reproduces by which method?",
+          "options": ["Spore formation", "Budding", "Layering", "Grafting"],
+          "answer": 1,
+          "explanation": "In yeast, small round outgrowths called buds form on the parent cell and separate to live independently (Activity 11.2)."
+        },
+        {
+          "id": 9,
+          "question": "In fungi such as Rhizopus, spores are formed inside:",
+          "options": ["A sac-like structure at the tip of hyphae", "The roots of the fungus", "Flowers", "The seed coat"],
+          "answer": 0,
+          "explanation": "Spores are formed in a sac-like structure at the tip of a hypha (Fig. 11.8a)."
+        },
+        {
+          "id": 10,
+          "question": "Why does mould appear on bread left in a warm, moist place?",
+          "options": ["Spores present in the air settle on the moist bread and grow", "Bread produces mould from its own starch", "Mould is a seed that sprouts", "Mould comes only from the water"],
+          "answer": 0,
+          "explanation": "Mould spores from the air settle on moist food and reproduce rapidly when warmth and moisture are available."
+        },
+        {
+          "id": 11,
+          "question": "Louis Pasteur's experiments proved that:",
+          "options": ["Life arises spontaneously from non-living matter", "New life always comes from pre-existing life", "Diseases are caused by bad air", "Cells arise without division"],
+          "answer": 1,
+          "explanation": "Pasteur's experiments disproved spontaneous generation and supported the idea that all life arises from existing life."
+        },
+        {
+          "id": 12,
+          "question": "Mitosis, the central process in asexual reproduction, produces:",
+          "options": ["Two daughter cells with the same chromosome number as the parent", "Gametes with half the chromosome number", "A fusion of two gametes", "Spores only"],
+          "answer": 0,
+          "explanation": "Mitosis produces two daughter cells identical to the parent cell, which is why the offspring are genetically identical."
+        },
+        {
+          "id": 13,
+          "question": "Offspring produced by asexual reproduction that are genetically identical to the parent are called:",
+          "options": ["Gametes", "Clones", "Hybrids", "Zygotes"],
+          "answer": 1,
+          "explanation": "Genetically identical offspring produced asexually are called clones."
+        },
+        {
+          "id": 14,
+          "question": "Sexual reproduction involves:",
+          "options": ["One parent only", "Two parents contributing genetic material", "Vegetative parts of a plant only", "Spore formation only"],
+          "answer": 1,
+          "explanation": "In sexual reproduction, both parents contribute genetic material to the offspring."
+        },
+        {
+          "id": 15,
+          "question": "Which special cell division forms gametes with half the chromosome number?",
+          "options": ["Mitosis", "Meiosis", "Budding", "Binary fission"],
+          "answer": 1,
+          "explanation": "Meiosis reduces the chromosome number to half, forming haploid gametes."
+        },
+        {
+          "id": 16,
+          "question": "How many chromosomes are present in a human body cell?",
+          "options": ["23", "46", "12", "92"],
+          "answer": 1,
+          "explanation": "Humans have 23 pairs of chromosomes, giving a total of 46."
+        },
+        {
+          "id": 17,
+          "question": "How many chromosomes does a human gamete (sperm or egg) have?",
+          "options": ["23", "46", "11", "44"],
+          "answer": 0,
+          "explanation": "Meiosis halves the number of chromosomes, so each gamete has 23."
+        },
+        {
+          "id": 18,
+          "question": "With three pairs of contrasting characters, how many different combinations can gametes carry (Activity 11.4)?",
+          "options": ["3", "6", "8", "9"],
+          "answer": 2,
+          "explanation": "Each pair gives 2 choices, so the total is 2 × 2 × 2 = 8."
+        },
+        {
+          "id": 19,
+          "question": "In a flower, which part produces pollen grains containing male gametes?",
+          "options": ["Stigma", "Anther", "Ovary", "Sepal"],
+          "answer": 1,
+          "explanation": "The anther, at the tip of the stamen, produces pollen grains with male gametes."
+        },
+        {
+          "id": 20,
+          "question": "Which whorl of the flower is the outermost and protects the flower in the bud stage?",
+          "options": ["Sepal", "Petal", "Stamen", "Pistil"],
+          "answer": 0,
+          "explanation": "Sepals are the outermost whorl and protect the developing flower bud."
+        },
+        {
+          "id": 21,
+          "question": "Which of the following is NOT a part of the pistil?",
+          "options": ["Stigma", "Style", "Ovary", "Anther"],
+          "answer": 3,
+          "explanation": "The pistil consists of stigma, style and ovary. The anther belongs to the stamen (male part)."
+        },
+        {
+          "id": 22,
+          "question": "Each ovule contains which female gamete?",
+          "options": ["Pollen grain", "Egg cell", "Sperm", "Zygote"],
+          "answer": 1,
+          "explanation": "Each ovule has an egg cell (female gamete) inside the ovary."
+        },
+        {
+          "id": 23,
+          "question": "Transfer of pollen from the anther of one plant to the stigma of a flower on another plant of the same kind is called:",
+          "options": ["Self-pollination", "Cross-pollination", "Fertilisation", "Germination"],
+          "answer": 1,
+          "explanation": "Pollen moving between different plants of the same type is cross-pollination."
+        },
+        {
+          "id": 24,
+          "question": "Wheat, maize and rice are mainly pollinated by:",
+          "options": ["Wind", "Water", "Insects", "Birds"],
+          "answer": 0,
+          "explanation": "These plants produce light, small pollen in large numbers, which wind carries."
+        },
+        {
+          "id": 25,
+          "question": "Sunflower, hibiscus and marigold are mainly pollinated by:",
+          "options": ["Wind", "Water", "Insects", "Birds"],
+          "answer": 2,
+          "explanation": "These flowers are brightly coloured, produce nectar and fragrance, and attract insects such as bees and butterflies."
+        },
+        {
+          "id": 26,
+          "question": "Which birds help pollinate flowers such as coral tree and hibiscus?",
+          "options": ["Indian white-eye and sunbirds", "Crows and parrots", "Owls and kites", "Pigeons and doves"],
+          "answer": 0,
+          "explanation": "The textbook names Indian white-eye and sunbirds as pollinators of these flowers."
+        },
+        {
+          "id": 27,
+          "question": "Which feature is typical of wind-pollinated flowers?",
+          "options": ["Bright coloured petals and nectar", "Light, small pollen in large numbers with a long, feathery stigma", "Large, sticky pollen with strong fragrance", "Thick, waxy petals"],
+          "answer": 1,
+          "explanation": "Wind pollination relies on light pollen produced in large numbers and feathery stigmas that trap it."
+        },
+        {
+          "id": 28,
+          "question": "After pollination, the pollen tube grows through which part to reach the ovary?",
+          "options": ["Filament", "Style", "Sepal", "Petal"],
+          "answer": 1,
+          "explanation": "The pollen tube grows down through the style into the ovary."
+        },
+        {
+          "id": 29,
+          "question": "After fertilisation, the ovary develops into:",
+          "options": ["Seed", "Fruit", "Flower", "Embryo"],
+          "answer": 1,
+          "explanation": "The ovary enlarges and develops into a fruit, while the ovules become seeds."
+        },
+        {
+          "id": 30,
+          "question": "After fertilisation, the ovule develops into:",
+          "options": ["Fruit", "Seed", "Zygote", "Pollen grain"],
+          "answer": 1,
+          "explanation": "Ovules develop into seeds inside the fruit."
+        },
+        {
+          "id": 31,
+          "question": "The fertilised egg formed after fusion of male and female gametes is called:",
+          "options": ["Zygote", "Clone", "Spore", "Bud"],
+          "answer": 0,
+          "explanation": "The fertilised egg is called a zygote, which later develops into an embryo."
+        },
+        {
+          "id": 32,
+          "question": "Which group of animals shows internal fertilisation?",
+          "options": ["Fish and frogs", "Reptiles, birds and mammals", "Hydra and yeast", "Insects only"],
+          "answer": 1,
+          "explanation": "In reptiles, birds and mammals, fertilisation takes place inside the female body."
+        },
+        {
+          "id": 33,
+          "question": "Which of these animals shows external fertilisation?",
+          "options": ["Lizard", "Bird", "Frog", "Human"],
+          "answer": 2,
+          "explanation": "Frogs and most fish release eggs and sperm into water, where fertilisation takes place outside the body."
+        },
+        {
+          "id": 34,
+          "question": "In the life cycle of a butterfly, the correct order of stages is:",
+          "options": ["Egg → Pupa → Larva → Adult", "Egg → Larva → Pupa → Adult", "Larva → Egg → Adult → Pupa", "Egg → Adult → Larva → Pupa"],
+          "answer": 1,
+          "explanation": "The butterfly passes through egg, larva (caterpillar), pupa and adult stages (Fig. 11.17)."
+        },
+        {
+          "id": 35,
+          "question": "Why are the testes kept in the scrotum?",
+          "options": ["To store urine", "To keep them slightly cooler than body temperature, which is needed for sperm formation", "To produce eggs", "To store sperm for long periods"],
+          "answer": 1,
+          "explanation": "The scrotum keeps the testes slightly cooler than body temperature, which is necessary for sperm production."
+        },
+        {
+          "id": 36,
+          "question": "Which tube carries sperm from the testes towards the urethra?",
+          "options": ["Vas deferens", "Oviduct", "Cervix", "Ureter"],
+          "answer": 0,
+          "explanation": "Sperm travel from the testes through the vas deferens, which opens into the urethra."
+        },
+        {
+          "id": 37,
+          "question": "Which organ is a bag-like structure where the foetus develops?",
+          "options": ["Ovary", "Uterus", "Oviduct", "Vagina"],
+          "answer": 1,
+          "explanation": "The uterus is the bag-like organ where the foetus develops."
+        },
+        {
+          "id": 38,
+          "question": "On approximately which day of a typical 28-day menstrual cycle does ovulation occur?",
+          "options": ["Day 5", "Day 14", "Day 21", "Day 28"],
+          "answer": 1,
+          "explanation": "Ovulation usually occurs around day 14, when the ovary releases a mature egg (Fig. 11.21)."
+        },
+        {
+          "id": 39,
+          "question": "Menstruation usually lasts about:",
+          "options": ["1 to 2 days", "3 to 7 days", "10 to 14 days", "21 to 35 days"],
+          "answer": 1,
+          "explanation": "Menstruation typically lasts 3 to 7 days. The full cycle repeats every 21 to 35 days."
+        },
+        {
+          "id": 40,
+          "question": "The age at which menstrual cycles usually begin (puberty) in girls is:",
+          "options": ["4 to 6 years", "10 to 14 years", "20 to 25 years", "35 to 40 years"],
+          "answer": 1,
+          "explanation": "The menstrual cycle usually begins at puberty, between the ages of 10 and 14."
+        },
+        {
+          "id": 41,
+          "question": "The sex of a human baby is determined by which parent's chromosome?",
+          "options": ["Only the mother", "The father, who contributes either X or Y", "Both parents equally in every case", "Neither parent"],
+          "answer": 1,
+          "explanation": "The mother always contributes an X chromosome, while the father contributes either X (female) or Y (male)."
+        },
+        {
+          "id": 42,
+          "question": "Pregnancy in humans usually lasts about:",
+          "options": ["6 months", "9 months", "12 months", "4 months"],
+          "answer": 1,
+          "explanation": "Human pregnancy lasts about nine months and is divided into three trimesters."
+        },
+        {
+          "id": 43,
+          "question": "From about which week does the developing embryo become a foetus?",
+          "options": ["Second week", "Ninth week", "Twentieth week", "Thirty-sixth week"],
+          "answer": 1,
+          "explanation": "From about the ninth week, the developing embryo is called a foetus."
+        },
+        {
+          "id": 44,
+          "question": "Which sexually transmitted infection can eventually lead to AIDS?",
+          "options": ["Gonorrhoea", "Syphilis", "HIV", "Genital warts"],
+          "answer": 2,
+          "explanation": "HIV can eventually lead to AIDS. Using condoms helps prevent its transmission."
+        },
+        {
+          "id": 45,
+          "question": "Which contraceptive method acts as a barrier to stop sperm from reaching the egg?",
+          "options": ["Copper-T", "Condom", "Oral pill", "Surgical blocking of fallopian tubes"],
+          "answer": 1,
+          "explanation": "Condoms and vaginal covers are barrier methods that stop sperm from reaching the egg."
+        },
+        {
+          "id": 46,
+          "question": "Copper-T is an example of:",
+          "options": ["Oral contraceptive", "Intra-uterine device (IUD)", "Barrier method", "Surgical abortion"],
+          "answer": 1,
+          "explanation": "Copper-T is an intra-uterine device placed in the uterus to prevent pregnancy."
+        },
+        {
+          "id": 47,
+          "question": "Who pioneered India's first test tube baby, Kanupriya Agarwal (Durga), in 1978?",
+          "options": ["P. Maheshwari", "Subhash Mukhopadhyay", "Raja Ramanna", "Louis Pasteur"],
+          "answer": 1,
+          "explanation": "Subhash Mukhopadhyay of Kolkata pioneered India's first test tube baby through experimental IVF work."
+        },
+        {
+          "id": 48,
+          "question": "Who is known as the 'Father of Indian Embryology'?",
+          "options": ["Subhash Mukhopadhyay", "P. Maheshwari", "Louis Pasteur", "Antoine Lavoisier"],
+          "answer": 1,
+          "explanation": "P. Maheshwari, known as the Father of Indian Embryology, developed in-vitro fertilisation in flowering plants."
+        },
+        {
+          "id": 49,
+          "question": "Prenatal sex determination is:",
+          "options": ["Encouraged for family planning", "Strictly prohibited by law in India", "Free only in government hospitals", "Allowed only after nine months of pregnancy"],
+          "answer": 1,
+          "explanation": "Prenatal sex determination is strictly prohibited by law in India to maintain a healthy sex ratio."
+        },
+        {
+          "id": 50,
+          "question": "Why are perishable foods refrigerated?",
+          "options": ["To increase the moisture of food", "To slow down the reproduction of moulds and bacteria", "To kill all seeds in the food", "To create fungi"],
+          "answer": 1,
+          "explanation": "Lower temperatures slow or stop the reproduction of moulds and bacteria, which prevents spoilage (Threads of Curiosity)."
+        }
+      ]
+    },
+    {
+      "chapterId": 2,
+      "chapterName": "Work, Energy, and Simple Machines",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Work done by a constant force is:",
+          "options": ["Force × time", "Force × displacement in the direction of force", "Mass × acceleration", "Force ÷ displacement"],
+          "answer": 1,
+          "explanation": "W = F × s, where s is the displacement in the direction of the force (Eq. 7.1 and 7.2)."
+        },
+        {
+          "id": 2,
+          "question": "The SI unit of work (and energy) is:",
+          "options": ["Newton", "Watt", "Joule", "Pascal"],
+          "answer": 2,
+          "explanation": "The SI unit of work and energy is the joule (J)."
+        },
+        {
+          "id": 3,
+          "question": "1 joule of work is equal to:",
+          "options": ["1 N × 1 m", "1 N ÷ 1 m", "1 kg × 1 m", "1 N × 1 s"],
+          "answer": 0,
+          "explanation": "1 J is the work done when a force of 1 N displaces an object by 1 m in the direction of the force."
+        },
+        {
+          "id": 4,
+          "question": "When a force acts perpendicular to the displacement, the work done by that force is:",
+          "options": ["Positive", "Negative", "Zero", "Equal to force × distance"],
+          "answer": 2,
+          "explanation": "There is no displacement in the direction of the force, so the work done is zero."
+        },
+        {
+          "id": 5,
+          "question": "A person pushes against a rigid wall that does not move. The work done on the wall is:",
+          "options": ["Zero, because the wall is not displaced", "Positive, because force is applied", "Negative, because the person is tired", "Equal to force × time"],
+          "answer": 0,
+          "explanation": "Work requires displacement in the direction of the force. Since the wall does not move, no work is done on it (Fig. 7.5)."
+        },
+        {
+          "id": 6,
+          "question": "The work done by a goalkeeper on a football while stopping it is:",
+          "options": ["Positive", "Negative", "Zero", "Infinite"],
+          "answer": 1,
+          "explanation": "The goalkeeper's force acts opposite to the ball's displacement, so the work is negative."
+        },
+        {
+          "id": 7,
+          "question": "A goalkeeper applies a force of 200 N, and her hand moves back 15 cm against the ball's motion. What is the work done on the ball?",
+          "options": ["30 J", "-30 J", "300 J", "-300 J"],
+          "answer": 1,
+          "explanation": "W = 200 N × (−0.15 m) = −30 J (Example 7.2)."
+        },
+        {
+          "id": 8,
+          "question": "For a force that is not constant, the work done can be found from the force-displacement graph as:",
+          "options": ["The slope of the graph", "The area under the graph", "The maximum force only", "The displacement only"],
+          "answer": 1,
+          "explanation": "Work equals the area under the force-displacement graph between the initial and final positions."
+        },
+        {
+          "id": 9,
+          "question": "Which statement is the work-energy theorem?",
+          "options": ["Work done = force × time", "Work done = power × time", "Work done on an object equals the change in its energy", "Energy is always created during work"],
+          "answer": 2,
+          "explanation": "The work-energy theorem states that work done on an object equals the change in its energy (Eq. 7.3)."
+        },
+        {
+          "id": 10,
+          "question": "The kinetic energy of an object of mass m moving with velocity v is:",
+          "options": ["mv", "mgh", "½ mv²", "ma"],
+          "answer": 2,
+          "explanation": "K = ½ mv² (Eq. 7.6)."
+        },
+        {
+          "id": 11,
+          "question": "If the velocity of a vehicle doubles, its kinetic energy becomes:",
+          "options": ["Double", "Four times", "Half", "The same"],
+          "answer": 1,
+          "explanation": "Since K ∝ v², doubling v makes K four times larger (Example 7.4)."
+        },
+        {
+          "id": 12,
+          "question": "A 0.2 kg cricket ball moves at 43 m/s. Its kinetic energy is approximately:",
+          "options": ["8.6 J", "92.45 J", "184.9 J", "369.8 J"],
+          "answer": 2,
+          "explanation": "K = ½ × 0.2 × 43² = 184.9 J (Example 7.5)."
+        },
+        {
+          "id": 13,
+          "question": "The gravitational potential energy of an object at height h is:",
+          "options": ["mgh", "½ mv²", "mv", "ma"],
+          "answer": 0,
+          "explanation": "U = mgh (Eq. 7.8)."
+        },
+        {
+          "id": 14,
+          "question": "A 200 g ball is thrown to a maximum height of 10 m. Taking g = 10 m/s², its potential energy at that height is:",
+          "options": ["2 J", "20 J", "200 J", "0.2 J"],
+          "answer": 1,
+          "explanation": "U = mgh = 0.2 × 10 × 10 = 20 J (Example 7.7)."
+        },
+        {
+          "id": 15,
+          "question": "Gravitational potential energy of an object near the Earth's surface depends on:",
+          "options": ["Mass and velocity", "Mass and height", "Height and velocity", "Velocity only"],
+          "answer": 1,
+          "explanation": "U = mgh, so it depends on mass and height only."
+        },
+        {
+          "id": 16,
+          "question": "Which quantity determines the speed of a child at the bottom of a frictionless slide?",
+          "options": ["Mass of the child", "Shape of the slide", "Height of the slide", "Colour of the slide"],
+          "answer": 2,
+          "explanation": "v = √(2gh), which depends only on the height of the slide (Example 7.8)."
+        },
+        {
+          "id": 17,
+          "question": "Conservation of mechanical energy holds when:",
+          "options": ["Friction is present", "Air resistance is significant", "No external forces act on the object", "The object is always accelerating"],
+          "answer": 2,
+          "explanation": "If no other external forces act, the total mechanical energy of the object remains constant."
+        },
+        {
+          "id": 18,
+          "question": "Why does a real pendulum eventually stop?",
+          "options": ["Mechanical energy is created", "Energy is lost to friction at the support and air resistance", "Gravity increases", "Its mass decreases"],
+          "answer": 1,
+          "explanation": "Energy is lost to friction and air resistance, so the pendulum slows down (Activity 7.2)."
+        },
+        {
+          "id": 19,
+          "question": "Power is defined as:",
+          "options": ["Work done per unit time", "Force per unit area", "Energy per unit mass", "Work done per unit displacement"],
+          "answer": 0,
+          "explanation": "P = W ÷ t, which is the rate of doing work (Eq. 7.11)."
+        },
+        {
+          "id": 20,
+          "question": "The SI unit of power is:",
+          "options": ["Joule", "Newton", "Watt", "Pascal"],
+          "answer": 2,
+          "explanation": "1 watt = 1 joule per second."
+        },
+        {
+          "id": 21,
+          "question": "One horsepower (hp) is approximately equal to:",
+          "options": ["100 W", "746 W", "1000 W", "500 W"],
+          "answer": 1,
+          "explanation": "1 hp is equal to 746 W (Threads of Curiosity, Chapter 7)."
+        },
+        {
+          "id": 22,
+          "question": "A weightlifter lifts a 75 kg mass through 2 m in 5 seconds. Taking g = 10 m/s², the power required is:",
+          "options": ["30 W", "150 W", "300 W", "3000 W"],
+          "answer": 2,
+          "explanation": "Work = mgh = 1500 J, so P = 1500 ÷ 5 = 300 W (Example 7.10)."
+        },
+        {
+          "id": 23,
+          "question": "A 1000 kg car accelerates from rest to 20 m/s in 10 seconds. The average engine power is:",
+          "options": ["2000 W", "20000 W", "200000 W", "200 W"],
+          "answer": 1,
+          "explanation": "Work = change in KE = 200000 J, so P = 200000 ÷ 10 = 20000 W (Example 7.11)."
+        },
+        {
+          "id": 24,
+          "question": "Which statement about simple machines is correct?",
+          "options": ["They create energy", "They reduce the total work done", "They change the magnitude or direction of force to make work easier, without reducing total work", "They increase total work"],
+          "answer": 2,
+          "explanation": "Simple machines make tasks easier by changing force magnitude or direction, but the total work stays the same."
+        },
+        {
+          "id": 25,
+          "question": "Mechanical advantage is defined as:",
+          "options": ["Load ÷ effort", "Effort ÷ load", "Load × effort", "Load − effort"],
+          "answer": 0,
+          "explanation": "Mechanical advantage = load ÷ effort (Eq. 7.12)."
+        },
+        {
+          "id": 26,
+          "question": "The mechanical advantage of a fixed pulley is:",
+          "options": ["0", "1", "2", "0.5"],
+          "answer": 1,
+          "explanation": "A fixed pulley only changes the direction of effort, so effort equals load and MA = 1."
+        },
+        {
+          "id": 27,
+          "question": "The main function of a fixed pulley is to:",
+          "options": ["Increase the force applied", "Change the direction of effort", "Store energy", "Reduce the work done"],
+          "answer": 1,
+          "explanation": "A fixed pulley makes it easier to pull downward rather than lift a load directly upward."
+        },
+        {
+          "id": 28,
+          "question": "The mechanical advantage of an inclined plane is given by:",
+          "options": ["h ÷ L", "L ÷ h", "mgh", "F × L"],
+          "answer": 1,
+          "explanation": "MA = load ÷ effort = mg ÷ F′ = L ÷ h (Eq. 7.13)."
+        },
+        {
+          "id": 29,
+          "question": "A ramp rises 30 cm over a horizontal base of 40 cm. Its mechanical advantage is approximately:",
+          "options": ["0.6", "1.33", "1.67", "2.5"],
+          "answer": 2,
+          "explanation": "The ramp length is 50 cm, so MA = 50 ÷ 30 = 1.67 (Example 7.12)."
+        },
+        {
+          "id": 30,
+          "question": "In a Class I lever, which part lies between the load and the effort?",
+          "options": ["Load", "Effort", "Fulcrum", "Ground"],
+          "answer": 2,
+          "explanation": "In a Class I lever, the fulcrum is in between (for example, scissors, seesaw, crowbar)."
+        },
+        {
+          "id": 31,
+          "question": "Which of these is an example of a Class II lever?",
+          "options": ["Tongs", "Wheelbarrow", "Broom", "Tweezers"],
+          "answer": 1,
+          "explanation": "In a Class II lever the load is in between. Examples are the wheelbarrow, lemon squeezer and bottle opener (Table 7.2)."
+        },
+        {
+          "id": 32,
+          "question": "Which of these is an example of a Class III lever?",
+          "options": ["Crowbar", "Scissors", "Tweezers", "Bottle opener"],
+          "answer": 2,
+          "explanation": "In a Class III lever the effort is in between. Examples are tweezers, tongs, broom, hammer and oar (Table 7.2)."
+        },
+        {
+          "id": 33,
+          "question": "The principle of a lever (balance condition) is:",
+          "options": ["Effort × effort arm = load × load arm", "Effort + effort arm = load + load arm", "Effort ÷ effort arm = load ÷ load arm", "Effort × load arm = load × effort arm"],
+          "answer": 0,
+          "explanation": "The lever balances when effort × effort arm = load × load arm (Eq. 7.15)."
+        },
+        {
+          "id": 34,
+          "question": "On a seesaw, a 15 kg child sits 2 m from the fulcrum. Where should a 30 kg child sit to balance it?",
+          "options": ["4 m", "2 m", "1 m", "0.5 m"],
+          "answer": 2,
+          "explanation": "15 × 2 = 30 × L, so L = 1 m (Example 7.13)."
+        },
+        {
+          "id": 35,
+          "question": "A lever reduces the force needed to do a task, but:",
+          "options": ["The total work done is reduced", "The total work done remains unchanged", "Energy is created", "Friction is removed"],
+          "answer": 1,
+          "explanation": "The effort moves through a larger distance, so the total work remains the same."
+        },
+        {
+          "id": 36,
+          "question": "A girl carries a box horizontally at constant speed. The work done by her upward force on the box is:",
+          "options": ["Positive", "Negative", "Zero", "Equal to the weight times the distance moved"],
+          "answer": 2,
+          "explanation": "The upward force is perpendicular to the horizontal displacement, so no work is done by it (Ready to Go Beyond)."
+        },
+        {
+          "id": 37,
+          "question": "When you push a wheelchair forward, the work you do on it is:",
+          "options": ["Positive", "Negative", "Zero", "Infinite"],
+          "answer": 0,
+          "explanation": "The force and displacement are in the same direction, so the work is positive (Fig. 7.7a)."
+        },
+        {
+          "id": 38,
+          "question": "When a girl slowly lowers a dumbbell, the work she does on it is:",
+          "options": ["Positive", "Negative", "Zero", "Infinite"],
+          "answer": 1,
+          "explanation": "Her holding force acts upward while the dumbbell moves downward, so the work is negative (Example 7.1)."
+        },
+        {
+          "id": 39,
+          "question": "The energy stored in food and fuel is:",
+          "options": ["Kinetic energy", "Chemical energy", "Nuclear energy only", "Sound energy"],
+          "answer": 1,
+          "explanation": "Food and fuel store chemical energy in the bonds between atoms (Fig. 7.10)."
+        },
+        {
+          "id": 40,
+          "question": "In an electric bulb, electrical energy is mainly converted into:",
+          "options": ["Sound and kinetic energy only", "Light and thermal energy", "Nuclear energy only", "Chemical energy only"],
+          "answer": 1,
+          "explanation": "A bulb converts electrical energy into light energy and thermal energy (Section 7.3)."
+        },
+        {
+          "id": 41,
+          "question": "The energy stored in a stretched rubber band or a compressed spring is:",
+          "options": ["Kinetic energy", "Elastic potential energy", "Chemical energy", "Thermal energy"],
+          "answer": 1,
+          "explanation": "Energy stored due to deformation is a form of potential energy (Section 7.4.2)."
+        },
+        {
+          "id": 42,
+          "question": "Energy stored due to the relative positions of objects in a system is called:",
+          "options": ["Kinetic energy", "Potential energy", "Thermal energy", "Sound energy"],
+          "answer": 1,
+          "explanation": "Stored energy due to position or configuration is potential energy."
+        },
+        {
+          "id": 43,
+          "question": "At the highest point of its upward motion, a thrown ball has:",
+          "options": ["Maximum KE and zero PE", "Zero KE and maximum PE", "Zero KE and zero PE", "Maximum KE and maximum PE"],
+          "answer": 1,
+          "explanation": "At the highest point the velocity is momentarily zero, so KE is zero, and the height is maximum, so PE is maximum."
+        },
+        {
+          "id": 44,
+          "question": "In Example 7.9, a 10000 kg truck at 20 m/s is stopped by a sand ramp with a retarding force of 50000 N on a 30° incline. What is the minimum ramp length?",
+          "options": ["10 m", "20 m", "40 m", "50 m"],
+          "answer": 1,
+          "explanation": "Energy balance gives 50000 × d + 50000 × d = 2000000, so d = 20 m."
+        },
+        {
+          "id": 45,
+          "question": "In Example 7.6, a 15000 kg jet is stopped within 100 m by a constant backward force of 367500 N. Its speed just before the hook was caught is:",
+          "options": ["35 m/s", "70 m/s", "140 m/s", "252 m/s"],
+          "answer": 1,
+          "explanation": "The work by the wire equals the change in KE: ½ × 15000 × v² = 367500 × 100, so v = 70 m/s (approximately 252 km/h)."
+        },
+        {
+          "id": 46,
+          "question": "The SI unit joule is named after:",
+          "options": ["James Watt", "Isaac Newton", "James Prescott Joule", "Alessandro Volta"],
+          "answer": 2,
+          "explanation": "James Prescott Joule studied the relation between mechanical and thermal energy (Meet a Scientist)."
+        },
+        {
+          "id": 47,
+          "question": "The unit of power, the watt, honours:",
+          "options": ["Newton", "James Watt", "Joule", "Pascal"],
+          "answer": 1,
+          "explanation": "The watt is named in honour of James Watt, who improved the steam engine (Meet a Scientist)."
+        },
+        {
+          "id": 48,
+          "question": "In a gharat (water mill), the potential energy of falling water is mainly converted into:",
+          "options": ["Thermal energy", "Kinetic energy", "Light energy", "Nuclear energy"],
+          "answer": 1,
+          "explanation": "The falling water gains kinetic energy, which turns the wheel (Bridging Science and Society)."
+        },
+        {
+          "id": 49,
+          "question": "The kinetic energy of an object moving with constant velocity:",
+          "options": ["Increases with position", "Decreases with position", "Remains constant", "Becomes zero"],
+          "answer": 2,
+          "explanation": "If the velocity is constant, the kinetic energy does not change (Pause and Ponder, question 5)."
+        },
+        {
+          "id": 50,
+          "question": "Two objects of mass m and 4m have the same kinetic energy. The ratio of their velocities (v of the lighter : v of the heavier) is:",
+          "options": ["1:2", "2:1", "1:4", "4:1"],
+          "answer": 1,
+          "explanation": "½mv² is the same for both, so v ∝ 1/√m. The lighter object moves 2 times faster, giving a ratio of 2:1 (Pause and Ponder, question 4)."
+        }
+      ]
+    },
+    {
+      "chapterId": 3,
+      "chapterName": "Atomic Foundations of Matter",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Who proposed the law of conservation of mass in 1789?",
+          "options": ["John Dalton", "Antoine Lavoisier", "Joseph Proust", "Louis Pasteur"],
+          "answer": 1,
+          "explanation": "Antoine Lavoisier proposed the Law of Conservation of Mass in 1789 (Section 9.1)."
+        },
+        {
+          "id": 2,
+          "question": "Which law states that mass can neither be created nor destroyed in a chemical reaction?",
+          "options": ["Law of Constant Proportions", "Law of Conservation of Mass", "Law of Multiple Proportions", "Dalton's Atomic Theory"],
+          "answer": 1,
+          "explanation": "The Law of Conservation of Mass states that the total mass is the same before and after a chemical reaction."
+        },
+        {
+          "id": 3,
+          "question": "Which of these is a physical change?",
+          "options": ["Burning of ethanol", "Dissolving salt in water", "Reaction of baking soda with vinegar", "Rusting of iron"],
+          "answer": 1,
+          "explanation": "Dissolving salt is a physical change, and the total mass of the solution equals the mass of water plus salt (Activity 9.1)."
+        },
+        {
+          "id": 4,
+          "question": "In an open flask, the reading seems to drop after baking soda reacts with vinegar. The main reason is:",
+          "options": ["Mass is destroyed in the reaction", "Carbon dioxide gas escapes into the air", "The balance is faulty", "Water is created and lost"],
+          "answer": 1,
+          "explanation": "The CO2 gas escapes from the open flask, so the final reading is lower (Activity 9.2, set-up 1)."
+        },
+        {
+          "id": 5,
+          "question": "4.0 g of calcium carbonate reacts with 2.92 g of hydrochloric acid. What is the total mass of reactants?",
+          "options": ["6.92 g", "7.92 g", "5.92 g", "8.44 g"],
+          "answer": 0,
+          "explanation": "4.0 g + 2.92 g = 6.92 g (Example 9.1)."
+        },
+        {
+          "id": 6,
+          "question": "12 g of carbon gives 44 g of carbon dioxide. How much carbon dioxide is produced from 2.4 g of carbon?",
+          "options": ["4.4 g", "8.8 g", "12 g", "2.4 g"],
+          "answer": 1,
+          "explanation": "1 g of carbon gives 44/12 g of CO2, so 2.4 g gives 2.4 × 44/12 = 8.8 g (Example 9.2)."
+        },
+        {
+          "id": 7,
+          "question": "Sodium and chlorine combine in the mass ratio 23:35.5 to form NaCl. How much chlorine is needed to react with 46 g of sodium?",
+          "options": ["35.5 g", "46 g", "71 g", "23 g"],
+          "answer": 2,
+          "explanation": "Chlorine required = (35.5 ÷ 23) × 46 = 71 g (Example 9.3)."
+        },
+        {
+          "id": 8,
+          "question": "Who proposed that elements in a compound always combine in a fixed mass ratio, irrespective of source?",
+          "options": ["John Dalton", "Antoine Lavoisier", "Joseph Proust", "Raja Ramanna"],
+          "answer": 2,
+          "explanation": "Joseph Proust proposed the Law of Constant (Definite) Proportions, also called Proust's Law."
+        },
+        {
+          "id": 9,
+          "question": "Water always contains hydrogen and oxygen in a mass ratio of 1:8. If 9 g of water is decomposed, how much hydrogen is obtained?",
+          "options": ["1 g", "8 g", "9 g", "2 g"],
+          "answer": 0,
+          "explanation": "9 g of water gives 1 g of hydrogen and 8 g of oxygen (Section 9.2)."
+        },
+        {
+          "id": 10,
+          "question": "In which year did John Dalton present his atomic theory?",
+          "options": ["1789", "1808", "1793", "1861"],
+          "answer": 1,
+          "explanation": "Dalton presented his atomic theory in 1808 (Meet a Scientist)."
+        },
+        {
+          "id": 11,
+          "question": "According to Dalton, atoms of the same element are:",
+          "options": ["Different in mass", "Identical in mass and chemical properties", "Always gaseous", "Able to be destroyed"],
+          "answer": 1,
+          "explanation": "One of Dalton's postulates states that atoms of a given element are identical in mass and chemical properties."
+        },
+        {
+          "id": 12,
+          "question": "According to Dalton's postulates, atoms are:",
+          "options": ["Created during reactions", "Destroyed during reactions", "Indivisible, and neither created nor destroyed in reactions", "Converted into energy during reactions"],
+          "answer": 2,
+          "explanation": "Dalton stated that atoms are indivisible and cannot be created or destroyed in a chemical reaction."
+        },
+        {
+          "id": 13,
+          "question": "A molecule is defined as:",
+          "options": ["A single atom of any metal", "An electrically neutral entity of more than one atom, capable of independent existence", "An ion of a compound", "A crystal lattice of ions"],
+          "answer": 1,
+          "explanation": "A molecule is an electrically neutral entity with more than one atom that can exist independently (Section 9.4)."
+        },
+        {
+          "id": 14,
+          "question": "Why does helium exist as single atoms rather than molecules?",
+          "options": ["Its atoms are stable", "It is radioactive", "It cannot form ions", "It is a compound"],
+          "answer": 0,
+          "explanation": "Helium's atoms are already stable, so they do not need to combine."
+        },
+        {
+          "id": 15,
+          "question": "Atoms are considered stable when their valence shell has how many electrons?",
+          "options": ["4", "8 (or 2 for the K-shell)", "6", "10"],
+          "answer": 1,
+          "explanation": "An octet (8 electrons) is stable, while the K-shell is complete with 2 electrons (Section 9.4)."
+        },
+        {
+          "id": 16,
+          "question": "A hydrogen molecule is held together by:",
+          "options": ["Ionic bond", "Single covalent bond", "Double covalent bond", "Metallic bond"],
+          "answer": 1,
+          "explanation": "Two hydrogen atoms share one pair of electrons, forming a single covalent bond (H—H)."
+        },
+        {
+          "id": 17,
+          "question": "An oxygen molecule (O2) is held together by:",
+          "options": ["Single covalent bond", "Double covalent bond", "Triple covalent bond", "Ionic bond"],
+          "answer": 1,
+          "explanation": "Two oxygen atoms share two pairs of electrons, forming a double bond (O=O)."
+        },
+        {
+          "id": 18,
+          "question": "How many shared pairs of electrons are there in a nitrogen molecule (N2)?",
+          "options": ["1", "2", "3", "4"],
+          "answer": 2,
+          "explanation": "Each nitrogen atom has 5 valence electrons and needs 3 more, so there are 3 shared pairs (triple bond) (Pause and Ponder, question 8)."
+        },
+        {
+          "id": 19,
+          "question": "In a water molecule, the oxygen atom forms how many covalent bonds?",
+          "options": ["1", "2", "3", "4"],
+          "answer": 1,
+          "explanation": "Oxygen shares one electron each with two hydrogen atoms, forming two covalent bonds (H2O)."
+        },
+        {
+          "id": 20,
+          "question": "The correct name for CO2 is:",
+          "options": ["Carbon dioxide", "Monocarbon dioxide", "Carbon oxide", "Dioxocarbon"],
+          "answer": 0,
+          "explanation": "CO2 is named carbon dioxide. The prefix 'mono-' is not used for the first element (Section 9.4.1C)."
+        },
+        {
+          "id": 21,
+          "question": "The correct name for PCl3 is:",
+          "options": ["Phosphorus chloride three", "Phosphorus trichloride", "Phosphorus trichlorine", "Tri-phosphorus chloride"],
+          "answer": 1,
+          "explanation": "The prefix 'tri-' indicates three chlorine atoms, and the second element ends in '-ide' (Section 9.4.1C)."
+        },
+        {
+          "id": 22,
+          "question": "The correct name for H2S is:",
+          "options": ["Dihydrogen sulfide", "Hydrogen sulfide", "Hydrogen disulfide", "Sulfur hydride"],
+          "answer": 1,
+          "explanation": "No prefix is added before hydrogen when it is the first element in the formula."
+        },
+        {
+          "id": 23,
+          "question": "The systematic name of ammonia (NH3) is:",
+          "options": ["Nitrogen hydride", "Nitrogen trihydride", "Ammonium", "Trinitrogen hydride"],
+          "answer": 1,
+          "explanation": "NH3 is actually nitrogen trihydride, but it is commonly called ammonia (Section 9.4.1C)."
+        },
+        {
+          "id": 24,
+          "question": "The correct name for CO is:",
+          "options": ["Carbon monoxide", "Carbon monooxide", "Monocarbon oxide", "Carbon oxide"],
+          "answer": 0,
+          "explanation": "The prefix 'mono-' is dropped before a vowel start, giving carbon monoxide, not carbon monooxide."
+        },
+        {
+          "id": 25,
+          "question": "When sodium loses its valence electron, it becomes:",
+          "options": ["An anion with a −1 charge", "A cation, Na+", "A neutral sodium atom", "Na2+"],
+          "answer": 1,
+          "explanation": "Sodium has 11 protons but only 10 electrons after losing one, so it becomes the cation Na+ (Fig. 9.11)."
+        },
+        {
+          "id": 26,
+          "question": "When chlorine gains an electron, it becomes:",
+          "options": ["A cation, Cl+", "An anion, Cl−", "A neutral chlorine atom", "Cl2−"],
+          "answer": 1,
+          "explanation": "Gaining one electron gives chlorine an extra negative charge, forming the chloride anion Cl− (Fig. 9.12)."
+        },
+        {
+          "id": 27,
+          "question": "The force that holds Na+ and Cl− together in sodium chloride is:",
+          "options": ["Covalent bond", "Ionic bond (electrostatic attraction)", "Hydrogen bond", "Metallic bond"],
+          "answer": 1,
+          "explanation": "Oppositely charged ions attract each other through an electrostatic force, which forms an ionic bond."
+        },
+        {
+          "id": 28,
+          "question": "In a sodium chloride crystal, each Na+ ion is surrounded by how many Cl− ions?",
+          "options": ["2", "4", "6", "8"],
+          "answer": 2,
+          "explanation": "Each Na+ is surrounded by six Cl− ions, and vice versa (Threads of Curiosity)."
+        },
+        {
+          "id": 29,
+          "question": "When a sulfur atom gains two electrons, it becomes:",
+          "options": ["S+", "S2+", "S2−", "S−"],
+          "answer": 2,
+          "explanation": "Gaining two electrons gives sulfur two units of negative charge, represented as S2−."
+        },
+        {
+          "id": 30,
+          "question": "Which type of element usually forms cations?",
+          "options": ["Chlorine", "Oxygen", "Sodium", "Fluorine"],
+          "answer": 2,
+          "explanation": "Metals such as sodium lose electrons to form positive ions (cations)."
+        },
+        {
+          "id": 31,
+          "question": "The correct name for MgS is:",
+          "options": ["Magnesium sulfide", "Magnesium sulfate", "Sulfur magnesium", "Magnesium disulfide"],
+          "answer": 0,
+          "explanation": "In ionic compounds, the cation is named first, and the anion ends in '-ide' (Section 9.5.2A)."
+        },
+        {
+          "id": 32,
+          "question": "Ionic compounds are typically formed when:",
+          "options": ["Two non-metals share electrons", "A metal combines with a non-metal", "Noble gases react with each other", "Two metals share electrons"],
+          "answer": 1,
+          "explanation": "Metals form cations and non-metals form anions, so ionic compounds form from metal and non-metal combinations (Section 9.5.2A)."
+        },
+        {
+          "id": 33,
+          "question": "The correct formula of calcium chloride is:",
+          "options": ["CaCl", "CaCl2", "Ca2Cl", "CaCl3"],
+          "answer": 1,
+          "explanation": "Ca2+ needs two Cl− ions to balance its charge, so the formula is CaCl2 (Section 9.5.2)."
+        },
+        {
+          "id": 34,
+          "question": "The correct formula of aluminium oxide is:",
+          "options": ["AlO", "Al2O3", "Al3O2", "AlO3"],
+          "answer": 1,
+          "explanation": "Al3+ and O2− cross over to give Al2O3 (Section 9.5.2)."
+        },
+        {
+          "id": 35,
+          "question": "The correct formula of magnesium oxide is:",
+          "options": ["Mg2O2", "MgO", "Mg2O", "MgO2"],
+          "answer": 1,
+          "explanation": "Mg2+ and O2− have equal valencies, so the formula is simplified to MgO."
+        },
+        {
+          "id": 36,
+          "question": "The correct formula of magnesium hydroxide is:",
+          "options": ["MgOH2", "Mg(OH)2", "Mg2OH", "MgOH"],
+          "answer": 1,
+          "explanation": "Two OH− ions are needed for each Mg2+, so brackets are used: Mg(OH)2."
+        },
+        {
+          "id": 37,
+          "question": "The correct formula of aluminium hydroxide is:",
+          "options": ["AlOH3", "Al(OH)3", "Al3OH", "Al(OH)2"],
+          "answer": 1,
+          "explanation": "Three OH− ions balance one Al3+, so the formula is Al(OH)3 (Section 9.5.2)."
+        },
+        {
+          "id": 38,
+          "question": "The correct formula of aluminium sulfate is:",
+          "options": ["Al2SO4", "AlSO4", "Al2(SO4)3", "Al3(SO4)2"],
+          "answer": 2,
+          "explanation": "Al3+ and SO4 2− combine as Al2(SO4)3 (Section 9.5.2)."
+        },
+        {
+          "id": 39,
+          "question": "The correct formula of calcium carbonate is:",
+          "options": ["Ca2CO3", "CaCO3", "Ca(CO3)2", "CaCO2"],
+          "answer": 1,
+          "explanation": "Ca2+ and CO3 2− have equal valencies, so the formula simplifies to CaCO3."
+        },
+        {
+          "id": 40,
+          "question": "Why does a solution of common salt conduct electricity, while solid salt does not?",
+          "options": ["Ions are free to move in the solution", "The solid contains only electrons", "Water breaks the ions into atoms", "Solid salt is a metal"],
+          "answer": 0,
+          "explanation": "Ions are fixed in the solid but can move freely when the compound dissolves in water (Section 9.6)."
+        },
+        {
+          "id": 41,
+          "question": "Why does sugar not conduct electricity when dissolved in water?",
+          "options": ["It does not dissolve in water", "It is covalent and forms no ions in solution", "It is a metal", "It is made of ions only"],
+          "answer": 1,
+          "explanation": "Sugar is a covalent compound that dissolves as molecules and does not produce ions (Section 9.6)."
+        },
+        {
+          "id": 42,
+          "question": "Naphthalene (a covalent compound) is most likely to dissolve in:",
+          "options": ["Water", "Petrol", "Sodium chloride solution", "Copper sulfate solution"],
+          "answer": 1,
+          "explanation": "Covalent compounds such as naphthalene are insoluble in water but dissolve in kerosene and petrol (Section 9.6)."
+        },
+        {
+          "id": 43,
+          "question": "Ionic compounds generally have:",
+          "options": ["Low melting and boiling points", "High melting and boiling points", "No melting point", "Melting points same as covalent compounds"],
+          "answer": 1,
+          "explanation": "Strong inter-ionic attractions make ionic compounds melt and boil at high temperatures."
+        },
+        {
+          "id": 44,
+          "question": "The molecular mass of water (H2O) is:",
+          "options": ["16 u", "18 u", "20 u", "2 u"],
+          "answer": 1,
+          "explanation": "(1 × 2) + (16 × 1) = 18 u (Example 9.4)."
+        },
+        {
+          "id": 45,
+          "question": "The molecular mass of carbon dioxide (CO2) is:",
+          "options": ["28 u", "32 u", "44 u", "12 u"],
+          "answer": 2,
+          "explanation": "(12 × 1) + (16 × 2) = 44 u (Example 9.5)."
+        },
+        {
+          "id": 46,
+          "question": "The molecular mass of nitric acid (HNO3) is (H = 1, N = 14, O = 16):",
+          "options": ["61 u", "62 u", "63 u", "65 u"],
+          "answer": 2,
+          "explanation": "1 + 14 + (16 × 3) = 63 u (Pause and Ponder, question 21)."
+        },
+        {
+          "id": 47,
+          "question": "The formula unit mass of sodium oxide (Na2O) is:",
+          "options": ["31 u", "46 u", "62 u", "78 u"],
+          "answer": 2,
+          "explanation": "(23 × 2) + (16 × 1) = 62 u (Example 9.6)."
+        },
+        {
+          "id": 48,
+          "question": "The formula unit mass of calcium nitrate, Ca(NO3)2, is:",
+          "options": ["124 u", "148 u", "164 u", "180 u"],
+          "answer": 2,
+          "explanation": "40 + 2 × (14 + 48) = 164 u (Example 9.7)."
+        },
+        {
+          "id": 49,
+          "question": "The formula unit mass of potassium chloride (KCl) is (K = 39, Cl = 35.5):",
+          "options": ["74.5 u", "39 u", "35.5 u", "113.5 u"],
+          "answer": 0,
+          "explanation": "39 + 35.5 = 74.5 u (Pause and Ponder, question 23)."
+        },
+        {
+          "id": 50,
+          "question": "The formula unit mass of magnesium hydroxide, Mg(OH)2, is (Mg = 24, O = 16, H = 1):",
+          "options": ["42 u", "58 u", "34 u", "24 u"],
+          "answer": 1,
+          "explanation": "24 + 2 × (16 + 1) = 58 u (Pause and Ponder, question 24)."
+        }
+      ]
+    }
+  ]
+}
