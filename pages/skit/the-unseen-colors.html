@@ -1,0 +1,186 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>The Unseen Colours | 9th E</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f5f9;
+      min-height: 100vh;
+      padding: 25px 15px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      color: #172033;
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #687386;
+      margin-bottom: 22px;
+      font-size: 15px;
+    }
+
+    .presentation {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    }
+
+    iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      border: none;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      transition: 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(0.94);
+    }
+
+    .download {
+      background: #16a36a;
+      color: white;
+    }
+
+    .visit {
+      background: #6254d9;
+      color: white;
+    }
+
+    .edit {
+      background: #172033;
+      color: white;
+    }
+
+    .footer {
+      margin-top: 25px;
+      color: #687386;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 15px 10px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .buttons {
+        gap: 9px;
+      }
+
+      .btn {
+        padding: 12px 17px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>The Unseen Colours</h1>
+    <p class="subtitle">A presentation by 9th E</p>
+
+    <div class="presentation">
+      <iframe
+        loading="lazy"
+        src="https://www.canva.com/design/DAHd4HY9CQI/5Uaqz0IWTKWqeLqURDA9HA/view?embed"
+        allowfullscreen
+        allow="fullscreen">
+      </iframe>
+    </div>
+
+    <div class="buttons">
+
+      <!-- Download -->
+      <a
+        class="btn download"
+        href="https://www.canva.com/design/DAHd4HY9CQI/5Uaqz0IWTKWqeLqURDA9HA/view"
+        target="_blank"
+        rel="noopener noreferrer">
+        ⬇ Download
+      </a>
+
+      <!-- Visit -->
+      <a
+        class="btn visit"
+        href="https://www.canva.com/design/DAHd4HY9CQI/5Uaqz0IWTKWqeLqURDA9HA/view"
+        target="_blank"
+        rel="noopener noreferrer">
+        ↗ Visit
+      </a>
+
+      <!-- Edit -->
+      <a
+        class="btn edit"
+        href="https://www.canva.com/design/DAHd4HY9CQI/5Uaqz0IWTKWqeLqURDA9HA/edit"
+        target="_blank"
+        rel="noopener noreferrer">
+        ✎ Edit
+      </a>
+
+    </div>
+
+    <div class="footer">
+      Designed with Canva · Created by 9th E
+    </div>
+
+  </div>
+
+</body>
+</html>
